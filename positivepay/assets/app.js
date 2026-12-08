@@ -236,8 +236,8 @@
       '<div class="afa-modal-card">' +
         '<div class="afa-modal-icon">' +
           '<svg viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">' +
-            '<circle cx="40" cy="40" r="40" fill="#0B7F79" fill-opacity="0.12"/>' +
-            '<polyline points="18 40 32 54 62 24" stroke="#0B7F79" stroke-width="4" ' +
+            '<circle cx="40" cy="40" r="40" fill="#09654C" fill-opacity="0.12"/>' +
+            '<polyline points="18 40 32 54 62 24" stroke="#09654C" stroke-width="4" ' +
                       'stroke-linecap="round" stroke-linejoin="round"/>' +
           '</svg>' +
         '</div>' +
@@ -262,7 +262,7 @@
 
   /* ── Confetti ── */
   function spawnConfetti() {
-    var colors = ['#E5222A', '#2EC4B6', '#F5C842', '#ffffff', '#0E0E0E'];
+    var colors = ['#E5222A', '#28AD80', '#F5C842', '#ffffff', '#0E0E0E'];
     var container = document.createElement('div');
     container.className = 'afa-confetti-container';
     document.body.appendChild(container);
@@ -476,7 +476,7 @@
       '.afa-ticker__item{display:inline-flex;align-items:center;gap:10px;padding:0 28px;font-size:13.5px;color:rgba(255,255,255,0.92);text-decoration:none;transition:color 120ms ease}' +
       '.afa-ticker__item:hover{color:#fff}' +
       '.afa-ticker__item:hover .afa-ticker__title{text-decoration:underline;text-underline-offset:3px}' +
-      '.afa-ticker__src{font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--academy-teal-light,#2EC4B6);flex-shrink:0}' +
+      '.afa-ticker__src{font-size:10px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--academy-teal-light,#28AD80);flex-shrink:0}' +
       '.afa-ticker__title{font-weight:500;color:#fff}' +
       '.afa-ticker__sep{color:rgba(255,255,255,0.25);flex-shrink:0;font-size:10px}' +
       '.afa-ticker__all{flex-shrink:0;padding:0 18px;height:100%;display:flex;align-items:center;font-size:11px;font-weight:700;letter-spacing:0.5px;color:#fff;background:rgba(255,255,255,0.06);border-left:1px solid rgba(255,255,255,0.08);text-decoration:none;transition:background 120ms ease}' +
@@ -669,7 +669,7 @@
       '.afa-enroll-modal__sub{font-size:14.5px;font-weight:500;line-height:1.5;color:#4B5563;margin:0 0 20px}' +
       '.afa-enroll-modal__list{list-style:none;padding:0;margin:0 0 22px;display:flex;flex-direction:column;gap:10px}' +
       '.afa-enroll-modal__list li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:#374151;font-weight:500}' +
-      '.afa-enroll-modal__list li svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--academy-teal,#0B7F79);stroke:currentColor;stroke-width:2.4;fill:none}' +
+      '.afa-enroll-modal__list li svg{width:15px;height:15px;flex-shrink:0;margin-top:2px;color:var(--academy-teal,#09654C);stroke:currentColor;stroke-width:2.4;fill:none}' +
       '.afa-enroll-modal__cta-row{display:flex;flex-direction:column;gap:8px}' +
       '.afa-enroll-modal__cta{display:flex;align-items:center;justify-content:center;width:100%;padding:13px 18px;background:var(--afs-red,#C70200);color:#fff;font-size:14.5px;font-weight:700;letter-spacing:0.2px;border:none;border-radius:10px;cursor:pointer;text-decoration:none;font-family:inherit;transition:background 120ms ease}' +
       '.afa-enroll-modal__cta:hover{background:#9D0200}' +
