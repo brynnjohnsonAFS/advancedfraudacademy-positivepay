@@ -23,7 +23,7 @@ These translate directly to code. Don't break them.
 | Rule | Implementation |
 |---|---|
 | Red `#C70200` is the **signal** color | Use for one thing per layout: primary CTA, flagged item, key metric. **Never** for body copy or section backgrounds with text on top. |
-| Green `#ADE25D` is **icon-container only** | Soft-green rounded square behind linework icons. **Never** a button, surface, or text color. |
+| Teal `#0B7F79` is **icon-container only** | Teal rounded square behind linework icons. **Never** a button, surface, or text color. |
 | Overlines above every H1/H2 | `font-weight: 700; font-size: 12px; letter-spacing: 2.4–2.8px; text-transform: uppercase; color: #C70200;` |
 | Pill buttons | The Academy uses `border-radius: 999px` on CTAs. (The parent AFS brand uses 8px — the Academy is the exception.) |
 | Linework icons only | 1.75 stroke-width, single color, housed in a rounded tile. No filled icons. No emoji. No unicode glyphs. |

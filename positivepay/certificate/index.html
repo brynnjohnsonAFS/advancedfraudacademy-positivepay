@@ -41,11 +41,11 @@
   .cert-overlay-title { font-size:20px;font-weight:800;color:var(--ink);margin-bottom:8px }
   .cert-overlay-sub { font-size:14px;color:var(--fg-2);max-width:280px;line-height:1.5 }
   .cert-progress-bar-outer { background:var(--afs-gray-2);border-radius:99px;height:10px;margin:8px 0 12px }
-  .cert-progress-bar-inner { background:var(--academy-green);border-radius:99px;height:10px;transition:width 0.3s ease }
+  .cert-progress-bar-inner { background:var(--academy-teal, #0B7F79);border-radius:99px;height:10px;transition:width 0.3s ease }
   .cert-lesson-list { list-style:none;margin:24px 0 32px;padding:0;display:flex;flex-direction:column;gap:10px }
   .cert-lesson-list li { display:flex;align-items:center;gap:12px;font-size:15px;font-weight:500 }
   .cert-lesson-list li .ck { width:22px;height:22px;border-radius:50%;border:2px solid var(--afs-gray-1);display:flex;align-items:center;justify-content:center;flex-shrink:0 }
-  .cert-lesson-list li.done .ck { background:var(--academy-green);border-color:var(--academy-green) }
+  .cert-lesson-list li.done .ck { background:var(--academy-teal, #0B7F79);border-color:var(--academy-teal, #0B7F79) }
   .cert-lesson-list li.done .ck svg { display:block }
   .cert-lesson-list li .ck svg { display:none;width:12px;height:12px;stroke:#fff;stroke-width:3;fill:none }
   .cert-lesson-list li a { color:var(--ink);text-decoration:none }
@@ -74,7 +74,7 @@
   }
   .cert-card::before {
     content:"";position:absolute;inset:0;
-    background:linear-gradient(135deg,rgba(173,226,93,0.06) 0%,transparent 60%);
+    background:linear-gradient(135deg,rgba(11,127,121,0.03) 0%,transparent 60%);
     pointer-events:none
   }
   .cert-eyebrow { font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--fg-3);margin-bottom:20px }
@@ -84,7 +84,7 @@
   .cert-section-label { font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--fg-3);margin-bottom:14px }
   .cert-skills { list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:10px }
   .cert-skills li { display:flex;align-items:flex-start;gap:10px;font-size:15px;color:var(--ink);line-height:1.5 }
-  .cert-skills li::before { content:"✓";color:var(--academy-green);font-weight:800;flex-shrink:0;margin-top:1px }
+  .cert-skills li::before { content:"✓";color:var(--academy-teal, #0B7F79);font-weight:800;flex-shrink:0;margin-top:1px }
   .cert-lessons-list { list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:8px }
   .cert-lessons-list li { font-size:14px;color:var(--fg-2);display:flex;gap:10px }
   .cert-lessons-list li::before { content:attr(data-num);color:var(--fg-3);font-weight:700;width:18px;flex-shrink:0 }

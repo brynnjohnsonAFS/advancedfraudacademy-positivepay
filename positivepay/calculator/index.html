@@ -49,7 +49,7 @@ window._linkedin_data_partner_ids.push(_linkedin_partner_id);
   --canvas: #ffffff; --surface-soft: #f3f3f3; --hairline: #d9d9d9; --hairline-soft: #e8e8e9;
   --ink-deep: #222222; --body-mid: #666666; --muted: #999999; --eyebrow: #5d5d66;
   --primary: #c70200; --primary-hover: #ee0312;
-  --value: #ade25d; --on-primary: #ffffff;
+  --value: #0b7f79; --value-on-dark: #2ec4b6; --on-primary: #ffffff;
   --font: 'Aileron', 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --r-md: 10px; --r-lg: 20px;
   --gutter: clamp(20px, 4vw, 40px); --section-y: clamp(48px, 8vw, 96px);
@@ -193,16 +193,16 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
 .vm-nii { color: var(--ink-deep); }
 .vm-clients { color: var(--body-mid); }
 .vm-cell.vm-na { color: var(--muted); opacity: 0.5; font-weight: 400; }
-/* FI Protection greens deepen Year 1 -> Year 3 to show protection compounding as the FI grows */
-.vm-row[data-year="1"] .vm-protect { color: #b6e26a; }
-.vm-row[data-year="2"] .vm-protect { color: #74c042; }
-.vm-row[data-year="3"] .vm-protect { color: #3f9d2f; }
+/* FI Protection teals deepen Year 1 -> Year 3 to show protection compounding as the FI grows */
+.vm-row[data-year="1"] .vm-protect { color: #14a89d; }
+.vm-row[data-year="2"] .vm-protect { color: #0b7f79; }
+.vm-row[data-year="3"] .vm-protect { color: #0a5f5c; }
 /* Mode A (business clients): FI Protection isn't modeled. Rather than three bare "—", a single
    subtle badge sits vertically centered across the whole column (positioned over it as an overlay
    so it never balloons one row). Mode guidance lives in the matrix-note footnote, not the badge. */
 .vm-lock-overlay { position: absolute; display: flex; align-items: center; justify-content: center; padding: 10px 8px; pointer-events: none; }
-.vm-unlock { pointer-events: auto; display: flex; flex-direction: column; align-items: center; gap: 9px; text-align: center; white-space: normal; max-width: 100%; font-weight: 400; font-size: 12px; line-height: 1.45; letter-spacing: 0; color: var(--body-mid); background: rgba(173,226,93,0.14); border: 1px dashed rgba(132,192,66,0.65); border-radius: 12px; padding: 14px 12px; }
-.vm-unlock svg { flex-shrink: 0; width: 22px; height: 22px; color: #74c042; }
+.vm-unlock { pointer-events: auto; display: flex; flex-direction: column; align-items: center; gap: 9px; text-align: center; white-space: normal; max-width: 100%; font-weight: 400; font-size: 12px; line-height: 1.45; letter-spacing: 0; color: var(--body-mid); background: rgba(11,127,121,0.07); border: 1px dashed rgba(11,127,121,0.45); border-radius: 12px; padding: 14px 12px; }
+.vm-unlock svg { flex-shrink: 0; width: 22px; height: 22px; color: #0b7f79; }
 .vm-unlock b { color: var(--ink-deep); font-weight: 700; }
 .matrix-note { font-size: 12px; color: var(--muted); line-height: 1.5; margin: 0 0 24px; }
 @media (max-width: 599px) {
@@ -414,7 +414,7 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
 .stat-band-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
 @media (min-width: 768px) { .stat-band-grid { grid-template-columns: repeat(3, 1fr); gap: 40px; } }
 .stat-band-item { padding-left: 16px; border-left: 3px solid var(--primary); }
-.stat-band-num { font-size: clamp(40px, 5vw, 56px); font-weight: 700; line-height: 1; color: var(--value); letter-spacing: -0.02em; }
+.stat-band-num { font-size: clamp(40px, 5vw, 56px); font-weight: 700; line-height: 1; color: var(--value-on-dark); letter-spacing: -0.02em; }
 .stat-band-label { font-size: 14px; color: var(--canvas); margin-top: 10px; line-height: 1.4; }
 .stat-band-sub { font-size: 12px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
 

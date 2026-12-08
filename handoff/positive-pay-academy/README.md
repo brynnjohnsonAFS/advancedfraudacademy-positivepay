@@ -62,7 +62,7 @@ The page is composed of these distinct sections, each in its own `<section>` in 
 When you extend this site with new pages or components, **do not break these:**
 
 - **Red is the signal color.** Use `#C70200` for the one thing per layout that matters: CTA, flagged item, key metric. Never for body copy or backgrounds with text on top.
-- **Green `#ADE25D` is the icon container color, NOT a UI surface.** Use it as the rounded tile behind linework icons. Don't use it for buttons, sections, or text.
+- **Teal `#0B7F79` is the icon container color, NOT a UI surface.** Use it as the rounded tile behind linework icons. Don't use it for buttons, sections, or text.
 - **Overlines (UPPERCASE, 2.8px tracking, red) appear above every heading.** This is the most recognizable AFS brand element. Don't drop them.
 - **Pill buttons** (`border-radius: 999px`) are the Academy CTA style. The parent AFS brand uses 8px-radius buttons; the Academy sub-brand gets pills.
 - **Icons are linework only.** 1.75 stroke-width. No filled icons, no emoji, no unicode-glyph substitutes.
@@ -76,7 +76,7 @@ The design tokens live in `tokens.css` (or in the inline `<style id="afs-tokens"
 ```css
 :root {
   --afs-red:        #C70200;   /* Primary CTA color */
-  --academy-green:  #ADE25D;   /* Accent for "Modern" in H1 + check-list icons */
+  --academy-teal:   #0B7F79;   /* Accent for "Modern" in H1 + check-list icons */
   --font-sans:      "Aileron", "Manrope", -apple-system, ...;
 }
 ```
