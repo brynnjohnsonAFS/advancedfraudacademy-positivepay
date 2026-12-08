@@ -377,10 +377,10 @@ p{margin:0;font-weight:500;font-size:17px;line-height:1.6;color:var(--fg-2);lett
 .track-foot{display:flex;justify-content:space-between;align-items:center;padding-top:18px;margin-top:auto;border-top:1px solid var(--afs-gray-2)}
 .track-foot .lessons{font-size:12.5px;font-weight:600;color:var(--fg-2)}
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:0.4px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
-.badge.live{background:rgba(9, 101, 76,0.1);color:var(--academy-teal, #09654C);border:1px solid rgba(9, 101, 76,0.175)}
+.badge.live{background:var(--academy-teal-pale, #DDF5EC);color:var(--academy-teal, #09654C);border:1px solid rgba(9, 101, 76,0.175)}
 .badge.soon{background:var(--afs-gray-2);color:var(--fg-3);border:1px solid var(--afs-gray-1)}
 .badge.soon::before{content:"";width:10px;height:10px;border:1.5px solid currentColor;border-radius:3px;display:inline-block;position:relative;background:transparent}
-.track .featured-tag{position:absolute;top:18px;right:18px;font-size:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--afs-red);background:rgba(194,6,0,0.07);padding:4px 8px;border-radius:6px}
+.track .featured-tag{position:absolute;top:18px;right:18px;font-size:10px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--academy-teal, #09654C);background:var(--academy-teal-pale, #DDF5EC);padding:4px 8px;border-radius:6px}
 
 /* ---------- Lesson list cards ---------- */
 .lesson-list{display:flex;flex-direction:column;gap:12px}
@@ -521,18 +521,18 @@ p{margin:0;font-weight:500;font-size:17px;line-height:1.6;color:var(--fg-2);lett
 .lesson-content li{font-size:17px;line-height:1.65;color:var(--fg-2);font-weight:500;margin-bottom:8px}
 .lesson-content strong{font-weight:700;color:var(--ink)}
 
-/* Callout boxes — the left bar is an editorial exception for the lesson reading column only; bars are grey or red, never teal */
-.callout-learn{background:var(--afs-gray-2);border-left:4px solid var(--afs-gray-4);border-radius:0 12px 12px 0;padding:24px 28px;margin:32px 0;display:flex;flex-direction:column;gap:12px}
-.callout-learn .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--fg-2)}
+/* Callout boxes */
+.callout-learn{background:var(--academy-teal-pale, #DDF5EC);border-radius:12px;padding:24px 28px;margin:32px 0;display:flex;flex-direction:column;gap:12px}
+.callout-learn .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--academy-teal, #09654C)}
 .callout-learn ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .callout-learn li{font-size:15.5px;line-height:1.55;color:var(--fg-1);font-weight:500;margin:0}
 
-.callout-do{background:rgba(194,6,0,0.04);border-left:4px solid var(--afs-red);border-radius:0 12px 12px 0;padding:22px 26px;margin:36px 0}
+.callout-do{background:rgba(194,6,0,0.04);border-radius:12px;padding:22px 26px;margin:36px 0}
 .callout-do .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--afs-red);margin-bottom:10px}
 .callout-do p{font-size:16px;color:var(--fg-1);font-weight:500;margin:0;line-height:1.6}
 
 /* Pull quotes */
-.pull-quote{margin:40px 0;padding:24px 32px;border:none;border-left:4px solid var(--afs-red);background:var(--afs-gray-2);border-radius:0 12px 12px 0}
+.pull-quote{margin:40px 0;padding:24px 32px;border:none;background:var(--afs-gray-2);border-radius:12px}
 .pull-quote p{font-size:19px;line-height:1.55;color:var(--ink);font-weight:600;font-style:italic;letter-spacing:0.1px;margin-bottom:12px}
 .pull-quote cite{font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--fg-3);font-style:normal}
 
@@ -547,12 +547,12 @@ p{margin:0;font-weight:500;font-size:17px;line-height:1.6;color:var(--fg-2);lett
 .quiz-option{display:flex;align-items:flex-start;gap:12px;padding:13px 16px;border-radius:8px;border:1.5px solid var(--afs-gray-1);cursor:pointer;transition:border-color 120ms ease,background 120ms ease;font-size:15.5px;font-weight:500;color:var(--fg-1);line-height:1.4}
 .quiz-option:hover{border-color:var(--ink);background:var(--afs-gray-2)}
 .quiz-option.selected{border-color:var(--ink);background:var(--afs-gray-2)}
-.quiz-option.correct{border-color:var(--academy-teal, #09654C);background:rgba(9, 101, 76,0.05);color:var(--ink)}
+.quiz-option.correct{border-color:var(--academy-teal, #09654C);background:var(--academy-teal-pale, #DDF5EC);color:var(--ink)}
 .quiz-option.incorrect{border-color:var(--afs-red);background:rgba(194,6,0,0.05);color:var(--fg-2)}
 .quiz-option .q-letter{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--fg-3);margin-top:2px;flex-shrink:0;width:14px}
 .quiz-feedback{margin-top:12px;padding:12px 16px;border-radius:8px;font-size:14px;font-weight:600;display:none}
 .quiz-feedback.visible{display:block}
-.quiz-feedback.correct{background:rgba(9, 101, 76,0.075);color:var(--academy-teal, #09654C)}
+.quiz-feedback.correct{background:var(--academy-teal-pale, #DDF5EC);color:var(--academy-teal, #09654C)}
 .quiz-feedback.incorrect{background:rgba(194,6,0,0.07);color:var(--afs-red-dark)}
 
 /* Lesson nav */
@@ -592,8 +592,8 @@ p{margin:0;font-weight:500;font-size:17px;line-height:1.6;color:var(--fg-2);lett
 @media(max-width:760px){.page-hero h1{font-size:36px}}
 
 /* ---------- What you'll walk away with box ---------- */
-.walkaway{background:var(--afs-gray-2);border:1px solid var(--afs-gray-1);border-radius:12px;padding:28px 32px;margin:40px 0}
-.walkaway .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--afs-red);margin-bottom:12px}
+.walkaway{background:var(--academy-teal-pale, #DDF5EC);border:1px solid rgba(9, 101, 76,0.15);border-radius:12px;padding:28px 32px;margin:40px 0}
+.walkaway .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--academy-teal, #09654C);margin-bottom:12px}
 .walkaway ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
 .walkaway li{font-size:16px;line-height:1.55;color:var(--fg-1);font-weight:500}
 
@@ -797,7 +797,7 @@ p{margin:0;font-weight:500;font-size:17px;line-height:1.6;color:var(--fg-2);lett
 @media(max-width:980px){.problem-grid{grid-template-columns:1fr;gap:40px}}
 .problem-text p{margin-top:18px;font-size:17px;color:var(--fg-2);font-weight:500;line-height:1.62}
 .problem-text p strong{color:var(--ink);font-weight:700}
-.stat-callout{margin-top:32px;padding:20px 24px;border-left:3px solid var(--afs-red);background:#FAFAFA;border-radius:0 12px 12px 0}
+.stat-callout{margin-top:32px;padding:20px 24px;background:#FAFAFA;border:1px solid var(--afs-gray-1);border-radius:12px}
 .stat-callout b{font-size:30px;font-weight:700;color:var(--ink);letter-spacing:-0.01em;line-height:1;display:block;font-family:var(--pp-mono)}
 .stat-callout span{display:block;margin-top:8px;font-size:14px;color:var(--fg-2);font-weight:500;line-height:1.5}
 .friction-list{display:flex;flex-direction:column;gap:10px}

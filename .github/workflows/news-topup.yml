@@ -1,0 +1,42 @@
+name: Fraud news top-up
+
+# Keeps the news page history complete. The live feed only looks back about
+# 30 days and stores nothing, so each week this adds the latest DOJ stories to
+# api/_lib/news-backfill.json. A commit to main triggers the Vercel deploy.
+# If nothing is new, no commit is made.
+
+on:
+  schedule:
+    - cron: '17 11 * * 1'   # Mondays, about 6:17 AM Eastern
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-topup
+  cancel-in-progress: false
+
+jobs:
+  topup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Add new DOJ stories to the backfill
+        run: node scripts/news-backfill/doj-api-topup.js
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- api/_lib/news-backfill.json; then
+            echo "No new stories."
+            exit 0
+          fi
+          node -e "JSON.parse(require('fs').readFileSync('api/_lib/news-backfill.json','utf8'))"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/_lib/news-backfill.json
+          git commit -m "Fraud news: weekly DOJ top-up"
+          git push
