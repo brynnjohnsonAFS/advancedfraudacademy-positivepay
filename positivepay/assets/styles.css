@@ -233,17 +233,17 @@ p{margin:0;font-weight:500;font-size:17px;line-height:1.6;color:var(--fg-2);lett
 .lesson-content strong{font-weight:700;color:var(--ink)}
 
 /* Callout boxes */
-.callout-learn{background:var(--academy-teal-pale, #DDF5EC);border-left:4px solid var(--academy-teal, #09654C);border-radius:0 12px 12px 0;padding:24px 28px;margin:32px 0;display:flex;flex-direction:column;gap:12px}
+.callout-learn{background:var(--academy-teal-pale, #DDF5EC);border-radius:12px;padding:24px 28px;margin:32px 0;display:flex;flex-direction:column;gap:12px}
 .callout-learn .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--academy-teal, #09654C)}
 .callout-learn ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
 .callout-learn li{font-size:15.5px;line-height:1.55;color:var(--fg-1);font-weight:500;margin:0}
 
-.callout-do{background:rgba(199,2,0,0.04);border-left:4px solid var(--afs-red);border-radius:0 12px 12px 0;padding:22px 26px;margin:36px 0}
+.callout-do{background:rgba(199,2,0,0.04);border-radius:12px;padding:22px 26px;margin:36px 0}
 .callout-do .callout-label{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--afs-red);margin-bottom:10px}
 .callout-do p{font-size:16px;color:var(--fg-1);font-weight:500;margin:0;line-height:1.6}
 
 /* Pull quotes */
-.pull-quote{margin:40px 0;padding:24px 32px;border:none;border-left:4px solid var(--academy-teal, #09654C);background:var(--afs-gray-2);border-radius:0 12px 12px 0}
+.pull-quote{margin:40px 0;padding:24px 32px;border:none;background:var(--afs-gray-2);border-radius:12px}
 .pull-quote p{font-size:19px;line-height:1.55;color:var(--ink);font-weight:600;font-style:italic;letter-spacing:0.1px;margin-bottom:12px}
 .pull-quote cite{font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--fg-3);font-style:normal}
 
