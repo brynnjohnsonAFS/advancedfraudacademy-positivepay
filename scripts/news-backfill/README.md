@@ -52,3 +52,16 @@ aggregator (`fraud-news-core.aggregateStories`) reads it at request
 time, concatenates with live RSS items, dedupes by URL + title key,
 and sorts by date desc. Backfilled items render through the same
 news template as live items.
+
+## Weekly top-up (automated)
+
+The Wayback pull above was one-time. Going forward,
+`scripts/news-backfill/doj-api-topup.js` extends `api/_lib/news-backfill.json`
+from the newest DOJ item it holds up to today, using the justice.gov press
+release API. It only adds missing URLs, so it is safe to re-run.
+
+`.github/workflows/news-topup.yml` runs it every Monday and commits the result
+to `main` (which deploys). To run it by hand: GitHub → Actions → "Fraud news
+top-up" → Run workflow, or locally `node scripts/news-backfill/doj-api-topup.js`
+and push. If a run fails, GitHub emails the repo owner; the usual cause would
+be justice.gov refusing the request.
