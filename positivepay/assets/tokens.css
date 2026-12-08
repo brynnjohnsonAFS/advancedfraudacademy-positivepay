@@ -23,7 +23,7 @@
   --afs-red:        #C70200;   /* Primary. Used for CTAs, accents, key brand mark */
   --afs-red-light:  #EE0312;   /* Hover / brighter accent */
   --afs-red-dark:   #9D0200;   /* Pressed / depth layer */
-  --afs-green:      #ADE25D;   /* Icon container fill (linework icons sit inside) */
+  --afs-green:      #0B7F79;   /* Icon container fill, teal (was lime); white linework icons sit inside */
 
   /* ── NEUTRALS ────────────────────────────────────────── */
   --afs-black:      #000000;   /* Logo, bold display type */
@@ -50,7 +50,7 @@
   --accent:         var(--afs-red);
   --accent-hover:   var(--afs-red-light);
   --accent-press:   var(--afs-red-dark);
-  --icon-tile:      var(--afs-green);       /* Green rounded square containing icons */
+  --icon-tile:      var(--afs-green);       /* Teal rounded square containing icons */
 
   /* ── STATE ───────────────────────────────────────────── */
   --success:        #2E7D32;
@@ -217,7 +217,7 @@ p, .t-p {
   text-transform: uppercase; letter-spacing: 1.2px;
 }
 
-/* Icon container — green rounded square per brand guide */
+/* Icon container — teal rounded square per brand guide */
 .afs-icon-tile {
   display: inline-flex;
   align-items: center;
@@ -226,7 +226,7 @@ p, .t-p {
   height: 56px;
   background: var(--afs-green);
   border-radius: 10px;
-  color: var(--afs-dark-grey);
+  color: #fff;
 }
 .afs-icon-tile svg { stroke: currentColor; fill: none; stroke-width: 1.75; }
 
