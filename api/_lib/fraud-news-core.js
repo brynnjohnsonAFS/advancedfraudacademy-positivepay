@@ -29,17 +29,26 @@
 //   • Nacha payments fraud resources (nacha.org)
 //   • ABA Deposit Account Fraud Survey (aba.com)
 //   • GSU Evidence-Based Cybersecurity Research Group (ebcs.gsu.edu)
+var DOJ_API = 'https://www.justice.gov/api/v1/press_releases.json?pagesize=50&sort=date&direction=DESC';
+
 var FEEDS = [
   {
     name: 'FBI',
     type: 'atom',
     url: 'https://www.fbi.gov/feeds/national-press-releases/atom.xml'
   },
-  {
-    name: 'DOJ',
-    type: 'rss',
-    url: 'https://www.justice.gov/feeds/justice-news.xml'
-  },
+  // DOJ press releases via the justice.gov JSON API, filtered by title term.
+  // The old RSS feed (justice-news.xml) only carries the latest 25 releases
+  // across ALL of DOJ — a few hours' worth — so fraud items almost never
+  // landed in it. The API includes every U.S. Attorney's Office release and
+  // lets us filter server-side; KEYWORDS still gate what is kept.
+  // 'fraud' is high-volume (~8/day), so it gets three pages (~18 days).
+  { name: 'DOJ', type: 'doj-api', maxAgeDays: 30, url: DOJ_API + '&parameters[title]=fraud&page=0' },
+  { name: 'DOJ', type: 'doj-api', maxAgeDays: 30, url: DOJ_API + '&parameters[title]=fraud&page=1' },
+  { name: 'DOJ', type: 'doj-api', maxAgeDays: 30, url: DOJ_API + '&parameters[title]=fraud&page=2' },
+  { name: 'DOJ', type: 'doj-api', maxAgeDays: 30, url: DOJ_API + '&parameters[title]=check' },
+  { name: 'DOJ', type: 'doj-api', maxAgeDays: 30, url: DOJ_API + '&parameters[title]=embezzl' },
+  { name: 'DOJ', type: 'doj-api', maxAgeDays: 30, url: DOJ_API + '&parameters[title]=mail%20theft' },
   {
     name: 'USPIS',
     type: 'rss',
@@ -262,6 +271,23 @@ function parseAtom(xml) {
   return items;
 }
 
+// justice.gov press-release API → same shape as parseRss/parseAtom output.
+// `date` is the release date as epoch seconds (midnight ET).
+function parseDojApi(text) {
+  var data;
+  try { data = JSON.parse(text); } catch (e) { return []; }
+  var rows = (data && data.results) || [];
+  return rows.map(function (r) {
+    var sec = parseInt(r.date, 10);
+    return {
+      title: decodeEntities(r.title || ''),
+      url: r.url || '',
+      pubDate: isFinite(sec) ? new Date(sec * 1000).toISOString() : '',
+      summary: decodeEntities(r.teaser || r.body || '')
+    };
+  });
+}
+
 // Parse a date string into ISO. Returns null for missing or unparseable input
 // — avoids throwing inside the per-feed map when a publisher emits weird dates.
 function toIsoOrNull(s) {
@@ -277,7 +303,9 @@ async function fetchFeed(feed) {
     var res = await fetch(feed.url, {
       headers: {
         'User-Agent': 'AdvancedFraudAcademy/1.0 (+https://advancedfraudacademy.com)',
-        'Accept': 'application/rss+xml, application/atom+xml, application/xml, text/xml'
+        'Accept': feed.type === 'doj-api'
+          ? 'application/json'
+          : 'application/rss+xml, application/atom+xml, application/xml, text/xml'
       },
       signal: AbortSignal.timeout ? AbortSignal.timeout(8000) : undefined
     });
@@ -286,7 +314,8 @@ async function fetchFeed(feed) {
       return [];
     }
     var xml = await res.text();
-    var parsed = feed.type === 'atom' ? parseAtom(xml) : parseRss(xml);
+    var parsed = feed.type === 'doj-api' ? parseDojApi(xml)
+               : feed.type === 'atom' ? parseAtom(xml) : parseRss(xml);
 
     var nowMs = Date.now();
     var maxAgeMs = feed.maxAgeDays ? feed.maxAgeDays * 24 * 60 * 60 * 1000 : null;
@@ -852,5 +881,7 @@ module.exports = {
   extractDocketId: extractDocketId,
   collapseByDocket: collapseByDocket,
   makeId: makeId,
-  aggregateStories: aggregateStories
+  aggregateStories: aggregateStories,
+  // Shared with scripts/news-backfill/doj-api-topup.js
+  _internals: { DOJ_API: DOJ_API, parseDojApi: parseDojApi, tagItem: tagItem, makeId: makeId, toIsoOrNull: toIsoOrNull }
 };
