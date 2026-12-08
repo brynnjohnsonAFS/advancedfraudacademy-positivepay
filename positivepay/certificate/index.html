@@ -30,7 +30,7 @@
 
   /* Locked state */
   #cert-locked { display:block }
-  .cert-preview-wrap { position:relative;margin-bottom:36px;border-radius:24px;overflow:hidden }
+  .cert-preview-wrap { position:relative;margin-bottom:36px;border-radius:20px;overflow:hidden }
   .cert-preview-blur { filter:blur(5px);opacity:0.35;pointer-events:none;user-select:none }
   .cert-preview-overlay {
     position:absolute;inset:0;display:flex;flex-direction:column;
@@ -38,7 +38,7 @@
     background:rgba(255,255,255,0.55);backdrop-filter:blur(2px)
   }
   .cert-lock-icon { width:44px;height:44px;margin-bottom:14px;color:var(--fg-3) }
-  .cert-overlay-title { font-size:20px;font-weight:800;color:var(--ink);margin-bottom:8px }
+  .cert-overlay-title { font-size:20px;font-weight:700;color:var(--ink);margin-bottom:8px }
   .cert-overlay-sub { font-size:14px;color:var(--fg-2);max-width:280px;line-height:1.5 }
   .cert-progress-bar-outer { background:var(--afs-gray-2);border-radius:99px;height:10px;margin:8px 0 12px }
   .cert-progress-bar-inner { background:var(--academy-teal, #09654C);border-radius:99px;height:10px;transition:width 0.3s ease }
@@ -69,7 +69,7 @@
   /* Claimed / certificate display state */
   #cert-claimed { display:none }
   .cert-card {
-    background:#fff;border:1px solid var(--afs-gray-1);border-radius:24px;
+    background:#fff;border:1px solid var(--afs-gray-1);border-radius:20px;
     padding:56px 64px;position:relative;overflow:hidden;margin-bottom:32px
   }
   .cert-card::before {
@@ -77,14 +77,14 @@
     background:linear-gradient(135deg,rgba(9, 101, 76,0.03) 0%,transparent 60%);
     pointer-events:none
   }
-  .cert-eyebrow { font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--fg-3);margin-bottom:20px }
-  .cert-name { font-size:48px;font-weight:800;letter-spacing:-0.03em;line-height:1.05;color:var(--ink);margin-bottom:16px }
+  .cert-eyebrow { font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--fg-3);margin-bottom:20px }
+  .cert-name { font-size:48px;font-weight:700;letter-spacing:-0.01em;line-height:1.05;color:var(--ink);margin-bottom:16px }
   .cert-statement { font-size:18px;line-height:1.6;color:var(--fg-2);margin-bottom:8px }
   .cert-date { font-size:14px;color:var(--fg-3);font-weight:600;margin-bottom:36px }
-  .cert-section-label { font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--fg-3);margin-bottom:14px }
+  .cert-section-label { font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--fg-3);margin-bottom:14px }
   .cert-skills { list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:10px }
   .cert-skills li { display:flex;align-items:flex-start;gap:10px;font-size:15px;color:var(--ink);line-height:1.5 }
-  .cert-skills li::before { content:"✓";color:var(--academy-teal, #09654C);font-weight:800;flex-shrink:0;margin-top:1px }
+  .cert-skills li::before { content:"✓";color:var(--academy-teal, #09654C);font-weight:700;flex-shrink:0;margin-top:1px }
   .cert-lessons-list { list-style:none;padding:0;margin:0 0 32px;display:flex;flex-direction:column;gap:8px }
   .cert-lessons-list li { font-size:14px;color:var(--fg-2);display:flex;gap:10px }
   .cert-lessons-list li::before { content:attr(data-num);color:var(--fg-3);font-weight:700;width:18px;flex-shrink:0 }

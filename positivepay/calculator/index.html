@@ -48,7 +48,7 @@ window._linkedin_data_partner_ids.push(_linkedin_partner_id);
 :root {
   --canvas: #ffffff; --surface-soft: #f3f3f3; --hairline: #d9d9d9; --hairline-soft: #e8e8e9;
   --ink-deep: #222222; --body-mid: #666666; --muted: #999999; --eyebrow: #5d5d66;
-  --primary: #c70200; --primary-hover: #ee0312;
+  --primary: #C20600; --primary-hover: #ee0312;
   --value: #09654c; --value-on-dark: #28ad80; --on-primary: #ffffff;
   --font: 'Aileron', 'Inter', 'Helvetica Neue', Arial, sans-serif;
   --r-md: 10px; --r-lg: 20px;
@@ -106,9 +106,9 @@ p { font-weight: 400; font-size: 16px; line-height: 1.6; color: var(--body-mid);
 /* soft left-anchored scrim — keeps the grid pulsing on the right */
 .hero-art-overlay::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, rgba(34,34,34,0.94) 0%, rgba(34,34,34,0.88) 34%, rgba(34,34,34,0.5) 66%, rgba(34,34,34,0.12) 100%); }
 /* drifting red glow for depth (matches product page .hero-panel::after) */
-.hero-art-glow { position: absolute; right: -150px; top: -150px; z-index: -1; width: 460px; height: 460px; border-radius: 50%; background: radial-gradient(circle, rgba(199,2,0,0.32), transparent 70%); filter: blur(20px); pointer-events: none; animation: pp-drift-glow 14s ease-in-out infinite; }
+.hero-art-glow { position: absolute; right: -150px; top: -150px; z-index: -1; width: 460px; height: 460px; border-radius: 50%; background: radial-gradient(circle, rgba(194,6,0,0.32), transparent 70%); filter: blur(20px); pointer-events: none; animation: pp-drift-glow 14s ease-in-out infinite; }
 .hero-art-eyebrow { display: inline-flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.18em; color: rgba(255,255,255,0.92); }
-.hero-art-eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 0 rgba(199,2,0,0.6); animation: pp-blink 2.4s ease-in-out infinite; }
+.hero-art-eyebrow .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 0 rgba(194,6,0,0.6); animation: pp-blink 2.4s ease-in-out infinite; }
 .hero-pillar-track { transition: opacity .35s ease, transform .35s ease; }
 .hero-pillar-track.is-out { opacity: 0; transform: translateY(-0.3em); }
 .hero-pillar-track.is-in { opacity: 0; transform: translateY(0.3em); }
@@ -135,7 +135,7 @@ p { font-weight: 400; font-size: 16px; line-height: 1.6; color: var(--body-mid);
 .mode-card:not(.active) { opacity: 0.6; }
 .mode-card:hover { transform: translateY(-2px); }
 .mode-card:not(.active):hover { opacity: 1; }
-.mode-card.active { border-color: var(--primary); box-shadow: 0 0 0 4px rgba(199,2,0,0.22); transform: translateY(-2px); }
+.mode-card.active { border-color: var(--primary); box-shadow: 0 0 0 4px rgba(194,6,0,0.22); transform: translateY(-2px); }
 .mode-card.active::after { content: "\2713 Selected"; position: absolute; top: 12px; right: 12px; background: var(--primary); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 0.04em; padding: 4px 9px; border-radius: 999px; }
 .mode-pick-hint { display: inline-flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--primary); margin-bottom: 18px; }
 .mode-pick-hint .hint-arrow { display: inline-flex; animation: hint-nudge 1.4s ease-in-out infinite; font-size: 15px; }
@@ -167,10 +167,10 @@ p { font-weight: 400; font-size: 16px; line-height: 1.6; color: var(--body-mid);
 .input-label .input-hint { display: block; font-size: 12px; font-weight: 400; color: var(--body-mid); margin-top: 2px; }
 input[type="range"] { width: 100%; -webkit-appearance: none; appearance: none; background: transparent; height: 28px; }
 input[type="range"]::-webkit-slider-runnable-track { height: 8px; background: var(--hairline); border-radius: 4px; }
-input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; height: 28px; width: 28px; border-radius: 50%; background: var(--primary); margin-top: -10px; border: 4px solid var(--canvas); box-shadow: 0 2px 8px rgba(199,2,0,0.35); cursor: pointer; transition: transform 0.12s ease, box-shadow 0.12s ease; }
-input[type="range"]:hover::-webkit-slider-thumb, input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.12); box-shadow: 0 3px 12px rgba(199,2,0,0.5); }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; height: 28px; width: 28px; border-radius: 50%; background: var(--primary); margin-top: -10px; border: 4px solid var(--canvas); box-shadow: 0 2px 8px rgba(194,6,0,0.35); cursor: pointer; transition: transform 0.12s ease, box-shadow 0.12s ease; }
+input[type="range"]:hover::-webkit-slider-thumb, input[type="range"]:active::-webkit-slider-thumb { transform: scale(1.12); box-shadow: 0 3px 12px rgba(194,6,0,0.5); }
 input[type="range"]::-moz-range-track { height: 8px; background: var(--hairline); border-radius: 4px; }
-input[type="range"]::-moz-range-thumb { height: 28px; width: 28px; border-radius: 50%; background: var(--primary); border: 4px solid var(--canvas); box-shadow: 0 2px 8px rgba(199,2,0,0.35); cursor: pointer; }
+input[type="range"]::-moz-range-thumb { height: 28px; width: 28px; border-radius: 50%; background: var(--primary); border: 4px solid var(--canvas); box-shadow: 0 2px 8px rgba(194,6,0,0.35); cursor: pointer; }
 select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); border-radius: var(--r-md); background: var(--canvas); font-family: var(--font); font-size: 15px; color: var(--ink-deep); cursor: pointer; }
 .toggle-row { display: flex; align-items: center; gap: 10px; margin-top: 14px; font-size: 13px; color: var(--body-mid); }
 .toggle-row input { width: auto; }
@@ -246,13 +246,13 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
 /* LOCK / FORM */
 .lock { padding-top: clamp(28px, 4vw, 44px); }
 .lock .lock-wrap { position: relative; background: var(--surface-soft); border: 1px solid var(--hairline); border-radius: var(--r-lg); padding: clamp(28px, 4vw, 48px); overflow: hidden; }
-.lock-guide-icon { width: clamp(84px, 12vw, 116px); height: clamp(84px, 12vw, 116px); display: block; margin-bottom: 22px; filter: drop-shadow(0 12px 22px rgba(199,2,0,0.20)); animation: guide-float 3.6s ease-in-out infinite; transform-origin: center; }
+.lock-guide-icon { width: clamp(84px, 12vw, 116px); height: clamp(84px, 12vw, 116px); display: block; margin-bottom: 22px; filter: drop-shadow(0 12px 22px rgba(194,6,0,0.20)); animation: guide-float 3.6s ease-in-out infinite; transform-origin: center; }
 @keyframes guide-float { 0%, 100% { transform: translateY(0) rotate(-2.5deg); } 50% { transform: translateY(-11px) rotate(2.5deg); } }
-.lock-guide-glow { position: absolute; top: 50%; left: 50%; width: 300px; height: 300px; margin: -150px 0 0 -150px; background: radial-gradient(circle, rgba(199,2,0,0.13) 0%, transparent 70%); pointer-events: none; animation: guide-pulse 3.6s ease-in-out infinite; z-index: 0; }
+.lock-guide-glow { position: absolute; top: 50%; left: 50%; width: 300px; height: 300px; margin: -150px 0 0 -150px; background: radial-gradient(circle, rgba(194,6,0,0.13) 0%, transparent 70%); pointer-events: none; animation: guide-pulse 3.6s ease-in-out infinite; z-index: 0; }
 @keyframes guide-pulse { 0%, 100% { opacity: 0.5; transform: scale(1); } 50% { opacity: 1; transform: scale(1.08); } }
 
 /* ANIMATED PEER-BENCHMARK GRAPHIC — floating card that cycles through the insights inside the guide */
-.pb-anim { position: relative; z-index: 1; width: clamp(184px, 22vw, 224px); animation: guide-float 3.6s ease-in-out infinite; transform-origin: center; filter: drop-shadow(0 14px 26px rgba(199,2,0,0.18)); }
+.pb-anim { position: relative; z-index: 1; width: clamp(184px, 22vw, 224px); animation: guide-float 3.6s ease-in-out infinite; transform-origin: center; filter: drop-shadow(0 14px 26px rgba(194,6,0,0.18)); }
 .pb-card { position: relative; background: var(--canvas); border: 1px solid var(--hairline); border-radius: 18px; padding: 20px 20px 14px; box-shadow: 0 18px 44px rgba(0,0,0,0.08); overflow: hidden; }
 .pb-corner { position: absolute; top: 0; right: 0; width: 34px; height: 34px; background: var(--primary); border-bottom-left-radius: 14px; }
 .pb-stage { position: relative; height: 124px; }
@@ -297,7 +297,7 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
 .lock-left .lead { margin-bottom: 0; }
 .lock-benefits { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; }
 .lock-benefits li { position: relative; padding-left: 24px; line-height: 1.4; }
-.lock-benefits li::before { content: ""; position: absolute; left: 0; top: 4px; width: 13px; height: 13px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='3' height='3' fill='%23222'/%3E%3Crect x='3.5' width='3' height='3' fill='%23222'/%3E%3Crect x='7' width='3' height='3' fill='%23C70200'/%3E%3Crect y='3.5' width='3' height='3' fill='%23222'/%3E%3Crect x='3.5' y='3.5' width='3' height='3' fill='%23222'/%3E%3Crect x='7' y='3.5' width='3' height='3' fill='%23222'/%3E%3Crect y='7' width='3' height='3' fill='%23222'/%3E%3Crect x='3.5' y='7' width='3' height='3' fill='%23222'/%3E%3Crect x='7' y='7' width='3' height='3' fill='%23222'/%3E%3C/svg%3E") center/contain no-repeat; }
+.lock-benefits li::before { content: ""; position: absolute; left: 0; top: 4px; width: 13px; height: 13px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Crect width='3' height='3' fill='%23222'/%3E%3Crect x='3.5' width='3' height='3' fill='%23222'/%3E%3Crect x='7' width='3' height='3' fill='%23C20600'/%3E%3Crect y='3.5' width='3' height='3' fill='%23222'/%3E%3Crect x='3.5' y='3.5' width='3' height='3' fill='%23222'/%3E%3Crect x='7' y='3.5' width='3' height='3' fill='%23222'/%3E%3Crect y='7' width='3' height='3' fill='%23222'/%3E%3Crect x='3.5' y='7' width='3' height='3' fill='%23222'/%3E%3Crect x='7' y='7' width='3' height='3' fill='%23222'/%3E%3C/svg%3E") center/contain no-repeat; }
 .lock-benefits .lb-label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.09em; color: var(--ink-deep); white-space: nowrap; margin-right: 6px; }
 .lock-benefits .lb-text { font-size: 13.5px; color: var(--body-mid); line-height: 1.4; }
 .lock-right { position: relative; display: flex; flex-direction: column; align-items: stretch; gap: 12px; background: var(--canvas); border: 1px solid var(--hairline); border-radius: var(--r-lg); padding: clamp(20px, 3vw, 28px); box-shadow: 0 14px 34px rgba(0,0,0,0.06); }
@@ -388,7 +388,7 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
 .soft-cta { background: transparent; padding-top: clamp(24px, 4vw, 48px); }
 .soft-cta-card { position: relative; overflow: hidden; isolation: isolate; background: var(--ink-deep); color: var(--canvas); border-radius: 28px; padding: clamp(40px, 6vw, 80px) clamp(28px, 5vw, 72px); }
 .soft-cta-card::before { content: ""; position: absolute; inset: 0; opacity: 0.05; pointer-events: none; background-image: linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px); background-size: 64px 64px; -webkit-mask-image: radial-gradient(ellipse at 20% 30%, #000 30%, transparent 75%); mask-image: radial-gradient(ellipse at 20% 30%, #000 30%, transparent 75%); }
-.soft-cta-card::after { content: ""; position: absolute; right: -180px; bottom: -180px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(199,2,0,0.30), transparent 70%); filter: blur(20px); pointer-events: none; z-index: 0; }
+.soft-cta-card::after { content: ""; position: absolute; right: -180px; bottom: -180px; width: 520px; height: 520px; border-radius: 50%; background: radial-gradient(circle, rgba(194,6,0,0.30), transparent 70%); filter: blur(20px); pointer-events: none; z-index: 0; }
 .soft-cta-body { position: relative; z-index: 1; max-width: 640px; }
 .soft-cta .eyebrow { color: var(--canvas); }
 .soft-cta h2 { color: var(--canvas); margin-bottom: 16px; max-width: 22ch; }
@@ -447,7 +447,7 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
 @keyframes modal-pop { from { opacity: 0; transform: translateY(16px) scale(0.97); } to { opacity: 1; transform: none; } }
 .calc-modal-close { position: absolute; top: 12px; right: 14px; background: none; border: none; font-size: 30px; line-height: 1; color: var(--muted); cursor: pointer; padding: 4px 8px; transition: color 0.2s ease; }
 .calc-modal-close:hover { color: var(--ink-deep); }
-.calc-modal-icon { width: 68px; height: 68px; margin-bottom: 16px; filter: drop-shadow(0 10px 18px rgba(199,2,0,0.18)); }
+.calc-modal-icon { width: 68px; height: 68px; margin-bottom: 16px; filter: drop-shadow(0 10px 18px rgba(194,6,0,0.18)); }
 .calc-modal .pb-anim { width: clamp(180px, 60vw, 208px); margin: 0 auto 20px; }
 .calc-modal .eyebrow { margin-bottom: 10px; }
 .calc-modal h2 { font-size: clamp(23px, 3vw, 29px); line-height: 1.15; margin-bottom: 12px; }
@@ -477,7 +477,7 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
       </div>
       <div class="hero-art-wrap">
         <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" class="hero-art" aria-hidden="true">
-          <g fill="#c70200">
+          <g fill="#C20600">
             <!-- Row 1 -->
             <rect x="0" y="0" width="36" height="36" rx="6" opacity="0.2"/>
             <rect x="40" y="0" width="36" height="36" rx="6" opacity="0.5"/>
@@ -733,9 +733,9 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
                     <svg class="pb-ico" viewBox="0 0 52 52" fill="none">
                       <rect x="8" y="30" width="9" height="14" rx="2" fill="#222222"/>
                       <rect x="21.5" y="22" width="9" height="22" rx="2" fill="#222222"/>
-                      <rect x="35" y="12" width="9" height="32" rx="2" fill="#C70200"/>
-                      <path d="M7 28 L24 19 L38 10" stroke="#C70200" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                      <path d="M38 10 L31.5 9 M38 10 L37 16.5" stroke="#C70200" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      <rect x="35" y="12" width="9" height="32" rx="2" fill="#C20600"/>
+                      <path d="M7 28 L24 19 L38 10" stroke="#C20600" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                      <path d="M38 10 L31.5 9 M38 10 L37 16.5" stroke="#C20600" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
                     </svg>
                     <span class="pb-label">Non-Interest Income</span>
                   </div>
@@ -745,16 +745,16 @@ select { width: 100%; padding: 12px 14px; border: 1px solid var(--hairline); bor
                       <path d="M4 38 a10 10 0 0 1 20 0 z" fill="#222222"/>
                       <circle cx="38" cy="16" r="6" fill="#222222"/>
                       <path d="M28 38 a10 10 0 0 1 20 0 z" fill="#222222"/>
-                      <circle cx="26" cy="13" r="7" fill="#C70200"/>
-                      <path d="M14 38 a12 12 0 0 1 24 0 z" fill="#C70200"/>
+                      <circle cx="26" cy="13" r="7" fill="#C20600"/>
+                      <path d="M14 38 a12 12 0 0 1 24 0 z" fill="#C20600"/>
                     </svg>
                     <span class="pb-label">See What Other FIs Do</span>
                   </div>
                   <div class="pb-slide pb-s3">
                     <svg class="pb-ico" viewBox="0 0 52 52" fill="none">
                       <path d="M8 36 a18 18 0 0 1 36 0" stroke="#222222" stroke-width="4" stroke-linecap="round"/>
-                      <path d="M8 36 a18 18 0 0 1 9.6 -15.9" stroke="#C70200" stroke-width="4" stroke-linecap="round"/>
-                      <line x1="26" y1="36" x2="36" y2="22" stroke="#C70200" stroke-width="3" stroke-linecap="round"/>
+                      <path d="M8 36 a18 18 0 0 1 9.6 -15.9" stroke="#C20600" stroke-width="4" stroke-linecap="round"/>
+                      <line x1="26" y1="36" x2="36" y2="22" stroke="#C20600" stroke-width="3" stroke-linecap="round"/>
                       <circle cx="26" cy="36" r="3.6" fill="#222222"/>
                     </svg>
                     <span class="pb-label">Internal Benchmarks</span>
@@ -956,9 +956,9 @@ Cost basis and setup scale with FI asset size. We'll share specifics when you ta
             <svg class="pb-ico" viewBox="0 0 52 52" fill="none">
               <rect x="8" y="30" width="9" height="14" rx="2" fill="#222222"/>
               <rect x="21.5" y="22" width="9" height="22" rx="2" fill="#222222"/>
-              <rect x="35" y="12" width="9" height="32" rx="2" fill="#C70200"/>
-              <path d="M7 28 L24 19 L38 10" stroke="#C70200" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M38 10 L31.5 9 M38 10 L37 16.5" stroke="#C70200" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="35" y="12" width="9" height="32" rx="2" fill="#C20600"/>
+              <path d="M7 28 L24 19 L38 10" stroke="#C20600" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M38 10 L31.5 9 M38 10 L37 16.5" stroke="#C20600" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span class="pb-label">Non-Interest Income</span>
           </div>
@@ -968,16 +968,16 @@ Cost basis and setup scale with FI asset size. We'll share specifics when you ta
               <path d="M4 38 a10 10 0 0 1 20 0 z" fill="#222222"/>
               <circle cx="38" cy="16" r="6" fill="#222222"/>
               <path d="M28 38 a10 10 0 0 1 20 0 z" fill="#222222"/>
-              <circle cx="26" cy="13" r="7" fill="#C70200"/>
-              <path d="M14 38 a12 12 0 0 1 24 0 z" fill="#C70200"/>
+              <circle cx="26" cy="13" r="7" fill="#C20600"/>
+              <path d="M14 38 a12 12 0 0 1 24 0 z" fill="#C20600"/>
             </svg>
             <span class="pb-label">See What Other FIs Do</span>
           </div>
           <div class="pb-slide pb-s3">
             <svg class="pb-ico" viewBox="0 0 52 52" fill="none">
               <path d="M8 36 a18 18 0 0 1 36 0" stroke="#222222" stroke-width="4" stroke-linecap="round"/>
-              <path d="M8 36 a18 18 0 0 1 9.6 -15.9" stroke="#C70200" stroke-width="4" stroke-linecap="round"/>
-              <line x1="26" y1="36" x2="36" y2="22" stroke="#C70200" stroke-width="3" stroke-linecap="round"/>
+              <path d="M8 36 a18 18 0 0 1 9.6 -15.9" stroke="#C20600" stroke-width="4" stroke-linecap="round"/>
+              <line x1="26" y1="36" x2="36" y2="22" stroke="#C20600" stroke-width="3" stroke-linecap="round"/>
               <circle cx="26" cy="36" r="3.6" fill="#222222"/>
             </svg>
             <span class="pb-label">Internal Benchmarks</span>

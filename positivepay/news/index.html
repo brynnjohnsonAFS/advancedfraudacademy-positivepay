@@ -25,7 +25,7 @@
 <style>
   /* ── News page styles ── */
   .news-hero { padding: 96px 0 32px }
-  .news-hero h1 { font-size: 56px; letter-spacing: -0.025em; margin: 16px 0 14px }
+  .news-hero h1 { font-size: 56px; letter-spacing:-0.01em; margin: 16px 0 14px }
   .news-hero .lede { font-size: 18px; line-height: 1.6; color: var(--fg-2); max-width: 680px }
   .news-meta { display: flex; align-items: center; gap: 14px; margin-top: 22px; font-size: 13px; font-weight: 600; color: var(--fg-3) }
   .news-meta .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--academy-teal, #09654C); display: inline-block; box-shadow: 0 0 0 4px rgba(9, 101, 76,0.09); animation: news-pulse 2s ease-in-out infinite }
@@ -133,11 +133,11 @@
   .news-grouping { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 18px; font-size: 13px; color: var(--fg-3) }
   .news-grouping-toggle { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 999px; border: 1.5px dashed var(--afs-gray-1); background: #fff; color: var(--fg-2); font-size: 12.5px; font-weight: 700; letter-spacing: 0.3px; cursor: pointer; font-family: inherit; transition: all 120ms ease; text-transform: uppercase }
   .news-grouping-toggle:hover { border-color: var(--ink); color: var(--ink) }
-  .news-grouping-toggle[aria-pressed="true"] { background: var(--academy-teal, #09654C); border-color: var(--ink); border-style: solid; color: #fff }
+  .news-grouping-toggle[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); border-style: solid; color: #fff }
   .news-grouping-toggle .news-grouping-count { font-weight: 600; opacity: 0.7 }
 
   /* Research & Data badge on item source line */
-  .news-research-badge { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 4px; background: var(--academy-teal, #09654C); color: #fff; font-size: 9.5px; font-weight: 800; letter-spacing: 0.6px; text-transform: uppercase; vertical-align: 1px }
+  .news-research-badge { display: inline-block; margin-left: 8px; padding: 1px 7px; border-radius: 4px; background: var(--ink); color: #fff; font-size: 9.5px; font-weight:700; letter-spacing: 0.6px; text-transform: uppercase; vertical-align: 1px }
 
   .news-list { display: flex; flex-direction: column; gap: 0; border-top: 1px solid var(--afs-gray-1) }
   .news-item { display: grid; grid-template-columns: 130px 1fr; gap: 32px; padding: 22px 0; border-bottom: 1px solid var(--afs-gray-1); align-items: start }
@@ -156,7 +156,7 @@
   .news-card { margin: 4px 0 10px; padding: 14px 16px; background: var(--afs-gray-2); border-radius: 8px; font-size: 13.5px; line-height: 1.55; color: var(--fg-2) }
   .news-card dl { margin: 0; display: grid; grid-template-columns: 110px 1fr; gap: 4px 14px }
   @media (max-width: 720px) { .news-card dl { grid-template-columns: 1fr; gap: 2px 0 } .news-card dt { margin-top: 6px } }
-  .news-card dt { margin: 0; font-size: 10.5px; font-weight: 800; color: var(--fg-3); letter-spacing: 0.7px; text-transform: uppercase; padding-top: 2px }
+  .news-card dt { margin: 0; font-size: 10.5px; font-weight:700; color: var(--fg-3); letter-spacing: 0.7px; text-transform: uppercase; padding-top: 2px }
   .news-card dd { margin: 0; color: var(--ink) }
   .news-card .card-typology { display: flex; flex-wrap: wrap; gap: 6px }
   .news-card .card-typology span { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #fff; border: 1px solid var(--afs-gray-1); font-size: 11px; font-weight: 700; color: var(--ink); letter-spacing: 0.2px }
@@ -242,7 +242,7 @@
             <span style="background:#FAFAFA;border:1px solid var(--afs-gray-1)"></span>
             <span style="background:#FCE4E2"></span>
             <span style="background:#F09994"></span>
-            <span style="background:#C70200"></span>
+            <span style="background:#C20600"></span>
           </span>
           <span class="legend-hi">More</span>
         </div>
@@ -541,7 +541,7 @@
     var ratio = max > 0 ? count / max : 0;
     if (ratio <= 0.33)  return { bg: '#FCE4E2', hot: 1 };  // light
     if (ratio <= 0.66)  return { bg: '#F09994', hot: 2 };  // medium
-    return                     { bg: '#C70200', hot: 3 };  // hot (AFS red)
+    return                     { bg: '#C20600', hot: 3 };  // hot (AFS red)
   }
 
   function renderMap() {

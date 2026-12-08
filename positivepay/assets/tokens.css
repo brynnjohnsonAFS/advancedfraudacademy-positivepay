@@ -5,11 +5,8 @@
    Source: AFS Brand Guidelines.pdf
 
    Aileron is the official typeface (Adobe Fonts).
-   ⚠ Substituted with Google Fonts "Manrope" until the licensed
-   Aileron .ttf/.woff2 files are dropped into /fonts.
-   Manrope is the closest free geometric sans with matching
-   weights (300/400/700) and similar x-height + terminals.
-   See README.md › FONTS for swap instructions.
+   Self-hosted from /fonts (woff2). Manrope stays in the
+   fallback stack only.
    ============================================================ */
 
 @font-face { font-family: 'Aileron'; font-style: normal; font-weight: 300; font-display: swap; src: url('fonts/aileron-300.woff2') format('woff2'); }
@@ -20,14 +17,16 @@
 
 :root {
   /* ── BRAND COLOR ─────────────────────────────────────── */
-  --afs-red:        #C70200;   /* Primary. Used for CTAs, accents, key brand mark */
+  --afs-red:        #C20600;   /* Primary, locked 2026-08-18. CTAs, accents, key brand mark */
   --afs-red-light:  #EE0312;   /* Hover / brighter accent */
   --afs-red-dark:   #9D0200;   /* Pressed / depth layer */
-  --afs-green:      #09654C;   /* Icon container fill, teal (was lime); white linework icons sit inside */
+  --afs-green:      #09654C;   /* Teal. Icon tiles (white linework) and positive states only: complete, correct, live */
+  --afs-teal-light: #28AD80;   /* Teal on dark surfaces */
 
   /* ── NEUTRALS ────────────────────────────────────────── */
   --afs-black:      #000000;   /* Logo, bold display type */
-  --afs-dark-grey:  #222222;   /* Dark surface, used in abstract graphics */
+  --afs-dark-grey:  #222222;   /* Primary text, hover borders */
+  --afs-ink:        #0E0E0E;   /* Dark surface: heroes, panels, strips */
   --afs-grey:       #595959;   /* Body text on light surfaces */
   --afs-gray-1:     #D9D9D9;   /* Hairlines, dividers */
   --afs-gray-2:     #F0F0F0;   /* Light surface, alt background */
@@ -44,8 +43,8 @@
 
   --bg-1:           var(--afs-white);       /* Default surface */
   --bg-2:           var(--afs-gray-2);      /* Section alt */
-  --bg-dark:        var(--afs-dark-grey);   /* Dark hero / abstract */
-  --bg-darker:      #1A1A1A;                /* Slightly darker than dark-grey, for abstract panels */
+  --bg-dark:        var(--afs-ink);         /* Dark hero / panels */
+  --bg-darker:      #0A0A0A;                /* Footer, deepest layer */
 
   --accent:         var(--afs-red);
   --accent-hover:   var(--afs-red-light);
@@ -91,13 +90,13 @@
   --shadow-sm: 0 1px 2px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.04);
   --shadow-md: 0 4px 10px rgba(0,0,0,0.06), 0 1px 3px rgba(0,0,0,0.04);
   --shadow-lg: 0 12px 32px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.04);
-  --shadow-red: 0 6px 18px rgba(199,2,0,0.30);
+  --shadow-red: 0 6px 18px rgba(194,6,0,0.30);
 
   /* ── TYPE ────────────────────────────────────────────── */
   --font-sans: "Aileron", "Manrope", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  /* Weights (per brand guide, stick to 300 / 400 / 700, with 600/800 reserved for tight headings) */
+  /* Weights: headings are Bold 700. 800 is reserved for 85px stat numerals. */
   --w-thin:     300;
   --w-regular:  400;
   --w-medium:   500;
@@ -120,6 +119,11 @@
   --t-display:       3.75rem;    /*  60px • Bold 700 • LH 1.16                */
   --t-stat:          4.0625rem;  /*  65px • Bold 700                          */
   --t-stat-large:    5.3125rem;  /*  85px • Black 800                         */
+
+  /* Web display tier (marketing + Academy pages): Bold 700, -0.01em */
+  --t-web-h2:        3rem;       /*  48px • LH 1.08 */
+  --t-web-h1:        4.5rem;     /*  72px • LH 1.02 */
+  --t-web-hero:      5.25rem;    /*  84px • LH 1.0  */
 }
 
 /* ============================================================
@@ -208,7 +212,7 @@ p, .t-p {
 .afs-btn--ghost { background: transparent; color: var(--afs-red); border: 1.5px solid var(--afs-red); padding: 12.5px 26.5px; border-radius: 8px; }
 .afs-btn--ghost:hover { background: var(--afs-red); color: var(--fg-on-red); }
 
-.afs-btn--dark { background: var(--afs-dark-grey); color: var(--fg-inverse); }
+.afs-btn--dark { background: var(--afs-ink); color: var(--fg-inverse); }
 .afs-btn--dark:hover { background: #000; }
 
 .afs-btn--link {
