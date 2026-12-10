@@ -18,6 +18,11 @@
 <link rel="stylesheet" href="../assets/tokens.css"/>
 <link rel="stylesheet" href="../assets/styles.css"/>
 <script src="../assets/app.js" defer></script>
+<style>
+/* Stack the two-column blocks on phones */
+@media(max-width:760px){.about-split{grid-template-columns:1fr !important;gap:32px !important}}
+@media(max-width:560px){.about-pair{grid-template-columns:1fr !important}}
+</style>
 </head>
 <body>
 
@@ -50,7 +55,7 @@
 <!-- WHY IT EXISTS -->
 <section style="padding-bottom:80px">
   <div class="wrap" style="max-width:880px">
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
+    <div class="about-split" style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
       <div>
         <span class="eyebrow" style="display:block;margin-bottom:16px">Why this exists</span>
         <h2 style="font-size:34px;margin-bottom:20px">Built from years of conversations.</h2>
@@ -84,7 +89,7 @@
       <div style="position:relative">
         <span class="eyebrow light" style="display:block;margin-bottom:16px">What you'll find here</span>
         <h2 style="color:#fff;font-size:36px;margin-bottom:24px">Five tracks. Twenty-six lessons. Nothing to watch, nothing to schedule.</h2>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+        <div class="about-pair" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
           <div style="background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:20px">
             <div style="font-size:13px;font-weight:700;color:#fff;letter-spacing:0.2px;margin-bottom:8px">Curriculum</div>
             <div style="font-size:15px;font-weight:500;color:rgba(255,255,255,0.85);line-height:1.5">5 tracks, 26 lessons, roughly 4 hours of total reading you can work through on your schedule</div>
